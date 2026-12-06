@@ -5,8 +5,8 @@
 - 🛡️ Former **Level 2 Security Analyst** at Kernellix: 15 months monitoring one of Myanmar's largest telecom networks in a 24/7 SOC with Splunk
 - 🎓 Final-year **B.Sc. Information Technology** at Stamford International University (GPA 4.00), and a **B.S. Computer Science** from University of the People
 - 🤖 Building AI tools in Python: RAG applications and n8n automations
-- 🔗 Currently studying blockchain
-- 📫 Looking for a **Security Analyst internship from February 2027**
+- 🔗 Currently studying blockchain, AI automation and Cybersecurity
+  
 
 ## 🚀 Featured projects
 
